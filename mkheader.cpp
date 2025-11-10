@@ -10,8 +10,8 @@
 
 #define FLASH_BLOCK_SIZE (0x1000)
 
-#define RAM_BASE_ADDR  (0x1c000000)
-#define RAM_ENTRY_ADDR (0x1c000000)
+#define RAM_BASE_ADDR  (0x1c010000)
+#define RAM_ENTRY_ADDR (0x1c010000)
 #define RAM_LIMIT_ADDR (0x1c050000)
 
 #define DIV_ROUND_UP(n,d) (((n) + (d) - 1) / (d))
